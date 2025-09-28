@@ -1,0 +1,27 @@
+* {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #1E1E1E;
+    margin: 0px;
+}
+
+h1 {
+    font-size: 70px;
+    color: #e6e7ed;
+    background-color: #22243e;
+    padding: 15px;
+}
+
+h2 {
+    font-size: 38px;
+    background-color: #b2b1bb;
+    padding: 10px;
+}
+  
+p {
+    font-size: 18pt;
+    padding: 15px;
+}
+
+body {
+    background-color: #EBEBEB;
+}
